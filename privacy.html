@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Privacy policy · Kinslope</title>
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<header>
+<a href="./" class="brand"><img src="mark.svg" width="44" height="44" alt="">Kinslope</a>
+<nav aria-label="Main"><a href="support">Support</a>
+<a href="privacy" aria-current="page">Privacy</a>
+<a href="terms">Terms</a></nav>
+</header>
+<main>
+<div class="intro">
+<small>Effective 18 December 2026</small>
+<h1>Privacy policy</h1>
+<p>Your plan starts on your phone. Family sync sends a copy to our service, where Kinslope and the people you invite can read it.</p>
+</div>
+<div class="layout">
+<aside><nav aria-label="On this page"><strong>On this page</strong>
+<a href="#operator">Who runs Kinslope</a>
+<a href="#phone">On your phone</a>
+<a href="#sync">Sign-in and sync</a>
+<a href="#access">Family and drivers</a>
+<a href="#services">Billing and diagnostics</a>
+<a href="#basis">Why we process data</a>
+<a href="#deletion">Export and deletion</a>
+<a href="#rights">Your rights</a></nav></aside>
+<article>
+<section><h2 id="operator">Who handles your information?</h2>
+<p>I’m Linus Westling, an individual developer in Sweden and the data controller for Kinslope. You can reach me at <a href="mailto:linus@fitzapapps.com">linus@fitzapapps.com</a>. This policy covers the app, its online services and this website.</p>
+<p>Kinslope is for adult caregivers. Records can describe another person, including a child, who may never use the app. A family member may supply those details. Tell that person what you plan to record and who will see it. Share only what you have permission and legal authority to share.</p>
+<p class="notice"><strong>Using a beta build?</strong> Use fictional care records and sandbox purchases only. Test data can disappear. Keep real care arrangements outside the beta.</p>
+</section>
+<section><h2 id="phone">What stays on your phone?</h2>
+<p>You can plan without an account. Names, visits, tasks, medication schedules and dose reports, notes, insurance details, photos and PDFs can reveal sensitive health information. The app encrypts the local plan and saved file copies with a key tied to the device. Protect your phone with a screen lock.</p>
+<p>When you scan a photo, Apple Vision or Google ML Kit recognises text on the device. Review it before saving. There is no generative AI, no AI advice and no upload for text recognition. Saved text and attachments can later sync with a shared plan.</p>
+<p>Reminders are local. Widgets and pickup updates may show times, counts or status on a visible screen. Check your phone’s notification settings. Kinslope does not track your movements or connect to clinical systems.</p>
+<p>Private use keeps plan content local. Billing, diagnostics and opening links can still make network requests, as described below.</p>
+</section>
+<section><h2 id="sync">What happens when you sign in?</h2>
+<p>Use Sign in with Apple on iOS or Google on Android. A Cloudflare Worker verifies the sign-in token. It stores a provider identifier, a Kinslope account ID and session information, including a hash of the session credential. This lets you restore synced records, manage access and collaborate. We don’t receive your password.</p>
+<p>If you enable family sync, the Worker receives records, changes, memberships, invitations, assignments and files over HTTPS. Cloudflare D1 stores the shared plan. The beta also stores attachments in D1. The service supports a private Cloudflare R2 bucket for files when enabled. The service can read synced content. It is not end-to-end encrypted.</p>
+<p>Changes made offline can upload when you next open the app online. Linking two platforms lets both sign-ins access the same account, including account deletion. Only link your own phones.</p>
+</section>
+<section><h2 id="access">Who else sees the plan?</h2>
+<p>Full family members can read and edit shared records, including documents. An invitation can reveal the family name. Send it privately. Owners can remove members to stop future server access. Removal cannot recall downloaded copies, exports or information someone already saw.</p>
+<p>A private ride request shows timing and status to the driver. Acceptance reveals the destination. A ride alone gives the driver no access to the rest of the plan. We may also disclose information if the law requires it.</p>
+</section>
+<section><h2 id="services">Which services receive data?</h2>
+<p><strong>Apple, Google and RevenueCat.</strong> The store handles payment details. RevenueCat handles purchase records, receipts or purchase tokens, subscription status, technical device and app information and an anonymous customer ID or Kinslope account ID. We use these to check purchases, restore access and verify family sponsorship. We send no care records for billing.</p>
+<p><strong>PostHog.</strong> We count onboarding completions, handover requests, subscription screen opens, purchases and restores. These events share one app identifier. We disable person profiles and location enrichment. We don’t record screens.</p>
+<p><strong>Sentry.</strong> Error reporting sends a category for a sync, local storage or display failure, plus a random event ID, time, severity, platform and app tag. It excludes stack traces and full native crash reports. Neither analytics nor error reports include care data, documents, names or account IDs.</p>
+<p><strong>Website and support.</strong> GitHub Pages serves this site. It has no analytics scripts or advertising cookies. Network providers can receive IP addresses and request details. The Worker uses IP addresses to limit sign-in attempts. If you email support, we receive your address and what you send. Please omit care details.</p>
+<p>We don’t sell personal data or use it for targeted advertising. Providers may process data outside the European Economic Area, including in the US. GDPR transfers require an adequacy decision or another valid safeguard, such as standard contractual clauses. Contact me for the safeguards applicable to a provider.</p>
+</section>
+<section><h2 id="basis">Why we use personal information</h2>
+<p>Under the GDPR, we rely on performance of our agreement to provide requested account, sync and subscription features. We rely on legitimate interests in securing the service, resolving support requests, understanding aggregate use and fixing errors where those interests do not override your rights. Legal obligations may require us to keep certain transaction records or respond to lawful requests.</p>
+<p>Health data needs <a href="https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/legal-grounds-processing-data_en">additional protection</a>. A family invitation does not establish explicit consent. The beta is for fictional care data only. Do not upload real health records. If information about you was entered by mistake, contact me to request removal.</p>
+</section>
+<section><h2 id="deletion">How long do records stay?</h2>
+<p>Local records stay until you remove them or clear the app’s data. Imports and exports can create temporary copies. <strong>Export plan as CSV</strong> makes a readable copy without attachments or credentials. Store it securely. Copies outside Kinslope are under the recipient’s control.</p>
+<p>Sessions last up to 30 days and unused family invitations expire after 48 hours. There’s no automatic expiry for an inactive family. Shared records stay until removed or the family is deleted. History, corrections and deletion markers may remain for sync. File cleanup runs separately and may retry. Backup copies can remain until rotation.</p>
+<p><a href="support#delete">Delete your account</a> to remove your sign-ins from Kinslope, end sessions and remove memberships and all families you own. Contributions in other families remain. Deletion clears the plan and saved files on that phone. Other devices, exported copies, provider accounts and store subscriptions are separate.</p>
+<p>Billing providers may keep transactions for purchase verification, disputes or legal requirements. We keep support messages as needed to resolve and document requests. Diagnostics follow the providers’ retention settings and cannot be looked up by Kinslope account ID.</p>
+</section>
+<section><h2 id="rights">How to exercise your rights</h2>
+<p>Under the GDPR you can request access, correction, erasure, restriction or a portable copy where applicable. You can object to processing based on legitimate interests. Where consent applies you can withdraw it at any time without affecting earlier lawful processing.</p>
+<p>Email <a href="mailto:linus@fitzapapps.com">linus@fitzapapps.com</a> even if you have no account. Describe the request without attaching medical documents. We may need to verify your identity or authority and protect other people’s information. We cannot retrieve a plan that only exists on your phone.</p>
+<p>You may complain to <a href="https://www.imy.se/en/complaint">Sweden’s Authority for Privacy Protection (IMY)</a> or your local data protection authority. We’ll update the effective date when this policy changes and provide additional notice where required.</p>
+</section>
+</article>
+</div>
+</main>
+<footer><span>© 2026 Linus Westling · Sweden</span><a href="mailto:linus@fitzapapps.com">linus@fitzapapps.com</a><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>
