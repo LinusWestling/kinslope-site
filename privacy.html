@@ -42,7 +42,7 @@
 <li><strong>Real care records are supported.</strong> If you choose sync or family sharing, schedules, medication records, notes and documents are stored by Cloudflare and are readable by the service. Synced content is not end-to-end encrypted.</li>
 <li><strong>Health information needs a valid basis.</strong> We ask for explicit consent before health information is synced. Only enter information about another person with their explicit consent or other lawful authority.</li>
 <li><strong>Stores handle payment.</strong> Apple or Google handles payment details. RevenueCat verifies the subscription using an opaque Kinslope account ID, without care records.</li>
-<li><strong>Limited diagnostics.</strong> Optional PostHog usage counts are off until you opt in. Sentry receives only fixed error categories and limited technical details. Neither receives care content.</li>
+<li><strong>Limited diagnostics.</strong> PostHog usage counts are on by default. You can turn them off in Settings. Sentry receives only fixed error categories and limited technical details. Neither receives care content.</li>
 <li><strong>No ads or sale of data.</strong> We do not sell personal information, use targeted advertising or track you across other companies’ apps or websites.</li>
 <li><strong>You can delete.</strong> Use the in-app deletion flow or email us. Deletion also requests revocation of Kinslope’s Sign in with Apple tokens.</li>
 </ul>
@@ -62,7 +62,7 @@
 <h3>Purchases</h3>
 <p>Apple or Google processes your payment and subscription. RevenueCat receives the opaque Kinslope account ID, product and transaction identifiers, receipts or purchase tokens, prices, renewal and expiry status, and technical app, device and storefront information needed to verify access. We use it to provide and restore Family Premium and confirm which family it covers. We do not send care records to RevenueCat and do not receive your payment-card details.</p>
 <h3>Usage counts and error reporting</h3>
-<p><strong>PostHog is opt-in.</strong> After you choose to share usage counts, PostHog’s EU cloud receives only these fixed events: onboarding completed, handover requested, subscription screen opened, purchase confirmed and restore confirmed. Every event uses the constant app identifier <code>com.kinslope.app</code>, with person profiles and GeoIP enrichment disabled. You can withdraw in Settings; withdrawal stops future events and does not affect planning, sharing or purchases.</p>
+<p><strong>Usage counts are on by default.</strong> PostHog’s EU cloud receives only these fixed events: onboarding completed, handover requested, subscription screen opened, purchase confirmed and restore confirmed. Every event uses the constant app identifier <code>com.kinslope.app</code>, with person profiles and GeoIP enrichment disabled. Turn off <strong>Usage analytics</strong> in Settings on this device to stop future events. Planning, sharing and purchases still work.</p>
 <p><strong>Sentry</strong> receives a fixed category for a sync, local-storage or rendering failure, a random event ID, timestamp, severity, platform and app tag. It does not receive stack traces, full native crash reports, names, account IDs, care records or documents.</p>
 <p>Network connections necessarily expose an IP address and request metadata to the receiving infrastructure. Cloudflare uses IP addresses for delivery, security and rate limiting. Kinslope does not use them to build a location history.</p>
 <h3>Website and support</h3>
@@ -78,8 +78,7 @@
 <ul>
 <li><strong>Contract, Article 6(1)(b):</strong> to provide requested accounts, sync, family collaboration, restoration and subscription features.</li>
 <li><strong>Explicit consent, Articles 6(1)(a) and 9(2)(a):</strong> to process health information where consent is required. Consent can be withdrawn without affecting earlier lawful processing.</li>
-<li><strong>Consent, Article 6(1)(a):</strong> for optional PostHog usage counts.</li>
-<li><strong>Legitimate interests, Article 6(1)(f):</strong> to secure and rate-limit the service, diagnose narrow technical failures, answer support requests and understand only aggregate, consented usage, where those interests do not override your rights.</li>
+<li><strong>Legitimate interests, Article 6(1)(f):</strong> to secure and rate-limit the service, diagnose narrow technical failures, answer support requests and improve Kinslope using anonymous, aggregate PostHog usage counts, where those interests do not override your rights. You can object to usage reporting by turning off Usage analytics in Settings.</li>
 <li><strong>Legal obligations, Article 6(1)(c):</strong> to keep required transaction records, handle legal requests and meet consumer or tax obligations.</li>
 </ul>
 <p>We do not make automated decisions with legal or similarly significant effects, use care data for advertising or sell personal information.</p>
@@ -118,7 +117,7 @@
 <p>Synced data is readable by the service and is not end-to-end encrypted. Protect your devices, sign-ins and exports, and invite only people you trust. No system can guarantee absolute security.</p>
 </section>
 <section><h2 id="rights">10. Your rights and choices</h2>
-<p>You can use a private plan without signing in, edit or delete records, leave a family, revoke invitations, withdraw optional analytics consent, export a CSV and delete your account. A CSV contains readable records but no attachments or credentials and cannot restore a plan.</p>
+<p>You can use a private plan without signing in, edit or delete records, leave a family, revoke invitations, turn off usage analytics, export a CSV and delete your account. A CSV contains readable records but no attachments or credentials and cannot restore a plan.</p>
 <p>Under the GDPR and UK GDPR you can request access, correction, erasure, restriction or portability where applicable, object to processing based on legitimate interests and withdraw consent. You may complain to <a href="https://www.imy.se/en/complaint">Sweden’s Authority for Privacy Protection (IMY)</a> or your local data-protection authority.</p>
 <p>Residents of California and other US states with comparable privacy laws can use the same contact route to request knowledge, access, correction or deletion and to appeal a refusal where applicable. We do not sell or share personal information for cross-context behavioural advertising and do not discriminate for exercising privacy rights.</p>
 <p>Email <a href="mailto:linus@fitzapapps.com">linus@fitzapapps.com</a>. Describe the request without attaching medical documents. We may need to verify identity or authority and protect other people’s information. We cannot retrieve a plan that exists only on your phone.</p>
