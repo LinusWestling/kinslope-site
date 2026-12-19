@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.kinslope.app",
+    "sha256_cert_fingerprints": [
+      "31:A0:A6:01:AF:F3:F7:B4:6F:DC:8F:5A:6B:1D:2E:00:93:A9:D4:3A:B2:09:2B:C4:0C:85:1D:EF:F7:C5:FE:62"
+    ]
+  }
+}]
