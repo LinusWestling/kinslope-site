@@ -61,6 +61,7 @@
 <p>Offline changes upload when the app next syncs while online. Cross-platform linking gives both provider sign-ins access to the same Kinslope account. Only link your own accounts.</p>
 <h3>Purchases</h3>
 <p>Apple or Google processes your payment and subscription. RevenueCat receives the opaque Kinslope account ID, product and transaction identifiers, receipts or purchase tokens, prices, renewal and expiry status, and technical app, device and storefront information needed to verify access. We use it to provide and restore Family Premium and confirm which family it covers. We do not send care records to RevenueCat and do not receive your payment-card details.</p>
+<p>RevenueCat also uses purchase history and country information to show us subscription trends. If a transaction does not include a country, RevenueCat estimates the country from the last IP address it sees and then discards that address. The country can appear alongside the account’s purchase history. This does not use GPS.</p>
 <h3>Usage counts and error reporting</h3>
 <p><strong>Usage counts are on by default.</strong> PostHog’s EU cloud receives only these fixed events: onboarding completed, handover requested, subscription screen opened, purchase confirmed and restore confirmed. Every event uses the constant app identifier <code>com.kinslope.app</code>, with person profiles and GeoIP enrichment disabled. Turn off <strong>Usage analytics</strong> in Settings on this device to stop future events. Planning, sharing and purchases still work.</p>
 <p><strong>Sentry</strong> receives a fixed category for a sync, local-storage or rendering failure, a random event ID, timestamp, severity, platform and app tag. It does not receive stack traces, full native crash reports, names, account IDs, care records or documents.</p>
@@ -86,7 +87,7 @@
 <section><h2 id="providers">5. Who receives your information</h2>
 <p><strong>Cloudflare, Inc.</strong> provides the Worker, network, EU D1 database and optional private R2 file storage. It processes synced accounts, family content and connection data as our infrastructure provider.</p>
 <p><strong>Apple Inc. and Google LLC</strong> provide sign-in on their respective platforms and operate the App Store and Google Play. They act as independent controllers for their own account, payment and store services.</p>
-<p><strong>RevenueCat, Inc.</strong> verifies subscriptions, renewals and restorations using purchase records and an opaque Kinslope account ID.</p>
+<p><strong>RevenueCat, Inc.</strong> verifies purchases and restorations and reports subscription trends using purchase records, country information and an opaque Kinslope account ID.</p>
 <p><strong>PostHog, Inc.</strong> provides EU-cloud hosting for the optional fixed usage events described above. <strong>Functional Software, Inc. (Sentry)</strong> provides error-event processing for the dedicated Kinslope project.</p>
 <p><strong>GitHub, Inc.</strong> hosts the static public website. Our email provider processes support messages when you contact us.</p>
 <p>We may also disclose information where legally required, to protect someone’s safety or our rights, or as part of a service transfer, subject to appropriate safeguards. Providers must protect the information they process for us and may use it only for the agreed services.</p>
